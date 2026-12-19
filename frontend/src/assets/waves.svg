@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 720" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="wash" x2="0" y2="1">
+      <stop stop-color="white" stop-opacity=".52"/><stop offset=".55" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="tint">
+      <stop stop-color="#81d6ff" stop-opacity=".25"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#b9a6ff" stop-opacity=".22"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 330C410 341 418 708 945 506S1384 223 1440 207V720H0Z" fill="url(#wash)"/>
+  <path d="M0 493C280 601 490 404 823 442S1229 587 1440 428V720H0Z" fill="url(#tint)"/>
+  <path d="M0 373C310 382 395 655 858 528S1278 302 1440 269V720H0Z" fill="url(#wash)"/>
+  <path d="M0 452C291 573 451 389 871 462S1232 599 1440 496V720H0Z" fill="url(#wash)"/>
+</svg>

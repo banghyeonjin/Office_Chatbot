@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="cover" x2=".8" y2="1">
+      <stop stop-color="#87f3da"/><stop offset=".6" stop-color="#42d5c2"/><stop offset="1" stop-color="#19afa6"/>
+    </linearGradient>
+    <linearGradient id="page" x2=".35" y2="1">
+      <stop stop-color="white"/><stop offset="1" stop-color="#c8f9ee"/>
+    </linearGradient>
+    <linearGradient id="pen" y2="0" x2="1">
+      <stop stop-color="#24b9b6"/><stop offset=".4" stop-color="#76efdb"/><stop offset="1" stop-color="#13b0ad"/>
+    </linearGradient>
+  </defs>
+  <g transform="rotate(-8 28 31)">
+    <rect x="8" y="8" width="41" height="51" rx="8" fill="#22aea5"/>
+    <rect x="6" y="6" width="41" height="51" rx="8" fill="url(#cover)"/>
+    <rect x="11" y="12" width="31" height="39" rx="4" fill="url(#page)"/>
+    <rect x="17" y="3" width="19" height="12" rx="4" fill="url(#cover)"/>
+    <path d="M18 24h17M18 32h14M18 40h7" stroke="#5acfc0" stroke-linecap="round" stroke-width="3.5"/>
+  </g>
+  <g transform="rotate(38 46 39)">
+    <rect x="40" y="15" width="12" height="35" fill="url(#pen)" rx="4"/>
+    <path d="M40 48v-2h12v2l-4.6 9q-1.4 2-2.8 0Z" fill="#ffdfa7"/>
+    <path d="M43 54h6l-2 4q-1 1-2 0Z" fill="#36657f"/>
+    <path d="M40 24h12" stroke="#e7fffc" stroke-width="3"/>
+  </g>
+</svg>

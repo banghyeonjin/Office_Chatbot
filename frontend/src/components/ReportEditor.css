@@ -1,0 +1,95 @@
+.report-editor {
+  width: 100%;
+  padding: 0;
+  margin-top: 14px;
+  border: 1px solid var(--border);
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 6px 24px #244e530a;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.sheet-bar, .sheet-warning, .sheet-footer {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 14px 20px;
+}
+.sheet-bar { justify-content: space-between; border-radius: 16px 16px 0 0; background: var(--soft); }
+.sheet-bar strong { font-size: 16px; }
+.sheet-bar p { font-size: 12px; color: #53666d; }
+.sheet-profile, .sheet-note { padding: 12px 18px; border-bottom: 1px solid var(--border); font-size: 13px; }
+.sheet-profile { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.sheet-profile > div { flex: 1 1 260px; }
+.sheet-profile p { color: var(--muted); font-size: 12px; }
+.sheet-profile p[role=status] { color: var(--accent); }
+.sheet-note { color: #86501e; background: #fff9ef; }
+.report-editor button { border-radius: 9px; padding: 7px 12px; font-size: 13px; font-weight: 600; color: var(--accent); }
+.sheet-warning { margin: 16px 18px 0; background: #fff5f2; border: 1px solid #f1c2b5; color: #a43a24; border-radius: 10px; }
+.sheet-warning strong { margin-right: 4px; font-size: 13px; }
+.sheet-warning button { color: inherit; border-color: #efc2b8; padding: 4px 9px; }
+.sheet-warning button:hover { border-color: currentColor; }
+.sheet-quick, .sheet-page { padding: 18px 24px 24px; }
+.sheet-quick { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.sheet-page { white-space: pre-wrap; }
+.sheet-text { margin: 6px 0; font-size: 13px; color: #425960; }
+.sheet-title { margin: 18px 0; text-align: center; font-size: 21px; font-weight: 700; }
+.sheet-heading { margin: 22px 0 8px; font-size: 15px; font-weight: 700; color: var(--accent); }
+.sheet-page table { border-collapse: collapse; width: 100%; font-size: 13px; }
+.sheet-page td { padding: 7px 10px; border: 1px solid var(--border); }
+.sheet-static { background: #f6f9fa; font-weight: 600; color: #45585f; }
+.sheet-field { display: inline-grid; vertical-align: middle; width: 100%; min-width: 0; gap: 4px; white-space: normal; }
+.sheet-text .sheet-field { width: min(100%, 220px); margin: 3px; }
+.sheet-label { color: #42555c; font-weight: 600; font-size: 12px; }
+.sheet-label:empty { display: none; }
+.sheet-static:has(+ td [data-labelled=true])::after { content: " *"; color: #b24129; }
+.sheet-label b { color: #b24129; }
+.sheet-label small { color: #006c60; background: #def5ef; padding: 2px 6px; border-radius: 5px; margin-left: 6px; font-size: 11px; }
+.sheet-field :is(input:not([type=checkbox]), textarea, select, .sheet-checks) {
+  height: auto;
+  min-height: 37px;
+  min-width: 0;
+  width: 100%;
+  background: white;
+  border: 1px solid var(--border);
+  padding: 7px 9px;
+  border-radius: 7px;
+  line-height: 1.5;
+  font-family: inherit;
+  font-size: 14px;
+  color: #20294b;
+}
+.sheet-field textarea { resize: vertical; }
+.sheet-field[data-missing=true] :is(input:not([type=checkbox]), textarea, select, .sheet-checks) {
+  border-color: #db795f;
+  background: #fff9f7;
+}
+.sheet-field :is(input, textarea, select):focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.sheet-checks { display: flex; flex-wrap: wrap; gap: 8px 15px; }
+.sheet-footer {
+  position: sticky;
+  bottom: -24px;
+  z-index: 1;
+  background: white;
+  box-shadow: 0 -4px 14px #294f5310;
+  border-top: 1px solid var(--border);
+  border-radius: 0 0 16px 16px;
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: 13px;
+}
+.sheet-footer [role=alert] { width: 100%; }
+.sheet-footer button { color: white; background: var(--accent); border: 0; padding: 10px 14px; }
+.sheet-footer button:hover { background: #424abe; }
+@media (max-width: 640px) {
+  .sheet-bar, .sheet-warning, .sheet-footer { padding: 10px 12px; }
+  .sheet-warning { margin: 12px 12px 0; }
+  .sheet-quick, .sheet-page { padding: 12px; }
+  .sheet-quick { grid-template-columns: 1fr; }
+  .sheet-page :is(table, tbody, tr, td) { display: block; }
+  .sheet-page td { border: 0; padding: 5px 0; }
+  .sheet-page td.sheet-static { padding: 4px 8px; }
+  .sheet-text .sheet-field { width: 100%; margin-inline: 0; }
+  .sheet-footer { bottom: -16px; font-size: 12px; }
+}

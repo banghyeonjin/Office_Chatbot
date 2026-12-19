@@ -1,0 +1,26 @@
+.workflow-steps {
+  list-style: none; display: flex; flex-wrap: wrap; gap: 6px;
+  margin: 10px 0 16px; padding: 0; font-size: 13px;
+}
+.workflow-steps li { background: #eef1f3; color: #53636d; border-radius: 8px; padding: 6px 10px; }
+.workflow-steps [data-state="completed"] { background: #dff6ef; color: #006557; }
+.workflow-steps [data-state^="waiting"], .workflow-steps [data-state="processing"] { background: #fff2d7; color: #845205; }
+.workflow-steps [data-state="failed"] { background: #fff0ef; color: #a13429; }
+.workflow-search, .workflow-action {
+  min-width: 0; margin: 14px 0; padding: 16px; border-radius: 14px;
+  border: 1px solid var(--border); background: white; font-size: 14px; line-height: 1.6;
+}
+.workflow-search summary { color: var(--accent); cursor: pointer; font-weight: 700; }
+.workflow-search div { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--border); }
+.workflow-search small { display: block; color: var(--muted); }
+.workflow-action label { display: grid; gap: 4px; margin-bottom: 12px; font-weight: 600; }
+.workflow-action input:not([type=checkbox]), .workflow-action textarea {
+  width: 100%; padding: 10px; border-radius: 8px; border: 1px solid var(--border);
+  font: inherit; font-weight: 400; resize: vertical; color: inherit;
+}
+.workflow-action .verify-send { display: flex; gap: 8px; }
+.workflow-action button { padding: 8px 14px; border-radius: 9px; margin: 4px 8px 4px 0; }
+.workflow-action button.primary { background: var(--accent); color: white; border-color: var(--accent); font-weight: bold; }
+.workflow-letter { white-space: pre-wrap; margin-bottom: 14px; }
+.workflow-letter strong { display: block; margin: 12px 0; font-size: 16px; }
+.workflow-letter p + p:last-child { margin-top: 12px; color: var(--accent); }

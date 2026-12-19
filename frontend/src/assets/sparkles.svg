@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180">
+  <defs>
+    <linearGradient id="violet" x2=".7" y2="1">
+      <stop stop-color="#dfc6ff"/><stop offset="1" stop-color="#8760ff"/>
+    </linearGradient>
+    <linearGradient id="blue" x2=".5" y2="1">
+      <stop stop-color="#87edff"/><stop offset="1" stop-color="#3d96ff"/>
+    </linearGradient>
+    <radialGradient id="bead" cx=".3" cy=".2" r=".8">
+      <stop stop-color="white"/><stop offset=".4" stop-color="#b1cfff"/><stop offset="1" stop-color="#9580ff"/>
+    </radialGradient>
+    <path id="star" d="M0-16Q2-2 14 0 2 2 0 16-2 2-14 0-2-2 0-16"/>
+  </defs>
+  <use href="#star" fill="url(#violet)" transform="translate(80 62) rotate(-9) scale(1.1)"/>
+  <use href="#star" fill="url(#blue)" transform="translate(99 42) scale(.52)"/>
+  <use href="#star" fill="url(#blue)" transform="translate(274 105) rotate(10)"/>
+  <use href="#star" fill="url(#violet)" transform="translate(294 85) scale(.48)"/>
+  <circle fill="url(#bead)" cx="261" cy="37" r="7"/>
+  <circle fill="url(#bead)" cx="93" cy="129" r="5"/>
+  <circle fill="#8fceff" cx="48" cy="101" r="3"/>
+  <circle fill="#c4b4ff" cx="310" cy="52" r="3"/>
+</svg>

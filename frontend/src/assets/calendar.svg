@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="blue" x2=".8" y2="1">
+      <stop stop-color="#8cdcff"/><stop offset=".5" stop-color="#599bff"/><stop offset="1" stop-color="#416cf5"/>
+    </linearGradient>
+    <linearGradient id="page" x2=".4" y2="1">
+      <stop stop-color="white"/><stop offset="1" stop-color="#d0e7ff"/>
+    </linearGradient>
+    <linearGradient id="ring">
+      <stop stop-color="#4667dd"/><stop offset=".48" stop-color="#accfff"/><stop offset="1" stop-color="#486de7"/>
+    </linearGradient>
+  </defs>
+  <g transform="rotate(-9 32 32)">
+    <rect x="8" y="13" width="49" height="44" rx="9" fill="#78a8fb"/>
+    <rect x="6" y="10" width="49" height="44" rx="9" fill="url(#blue)"/>
+    <path d="M6 25h49v20q0 9-9 9H15q-9 0-9-9Z" fill="url(#page)"/>
+    <g fill="url(#ring)">
+      <rect x="16" y="4" width="6" height="14" rx="3"/><rect x="39" y="4" width="6" height="14" rx="3"/>
+    </g>
+    <path d="M16 34h1m12 0h1m12 0h1M16 44h1m12 0h1" stroke="#69a2ff" stroke-width="5.5" stroke-linecap="round"/>
+  </g>
+  <circle cx="47" cy="46" r="14" fill="url(#blue)" stroke="#f5faff" stroke-width="2"/>
+  <path d="M47 39v7l5 3" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/>
+</svg>

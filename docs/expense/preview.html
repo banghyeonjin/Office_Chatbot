@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; form-action 'none'">
+<title>Office Chatbot | 지출결의 · 2027 실습 양식 검토본</title>
+<style>
+*{box-sizing:border-box}html{scroll-padding-top:78px}body{margin:0;background:#eef2fa;color:#192648;font:15px/1.55 "Segoe UI","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere;letter-spacing:-.025em;font-variant-numeric:tabular-nums}
+nav,.row,.foot,.step,.actions,.line{display:flex;align-items:center;gap:10px;flex-wrap:wrap}nav{position:sticky;top:0;z-index:1;background:#172447;color:white;justify-content:center;padding:12px 8px;box-shadow:0 4px 16px #20387020}nav b{margin-right:16px}nav a{color:white;text-decoration:none;padding:6px 12px;border-radius:6px;background:#33436c}nav a:hover,nav a:focus{background:#575dd6}
+article{max-width:960px;margin:32px auto;padding:40px 50px;background:white;border-radius:16px;box-shadow:0 6px 32px #26345e0d;--tone:#087563;--soft:#e5f7f1}
+.over{--tone:#ad421b;--soft:#fff0e7}.plan{--tone:#454db9;--soft:#eef1ff}
+.row,.foot,.line{justify-content:space-between}.bar{color:#5059ce;font-weight:700;border-bottom:2px solid #273862;padding-bottom:11px;letter-spacing:.02em}.bar small{color:#586481}small,.muted,.foot{font-size:.88em;color:#566580}h1,h2,h3,p{margin:0}h1{font-size:2.05em;letter-spacing:-.055em;line-height:1.25}h2{font-size:1.16em;margin:1.35em 0 .55em;display:flex;align-items:center;gap:9px}h2 i{font:700 .8em "Segoe UI",sans-serif;color:#515bca}h3{font-size:1em}p+p{margin-top:5px}.title{margin:20px 0 8px}.badge,.tag{display:inline-block;color:var(--tone);background:var(--soft);padding:5px 12px;border-radius:6px;font-weight:bold}.tag{font-size:.86em;padding:3px 7px}
+.step{background:#f3f5fc;margin:16px 0;padding:10px 14px;border-radius:8px;justify-content:space-between;font-size:.91em;color:#606d87}.step b{color:#434cc1}.step span{color:#8894b3}
+table{border-collapse:collapse;width:100%;font-size:.95em;text-align:left}th,td{padding:8px 10px;border-bottom:1px solid #dae0ed}th{color:#475675;background:#f1f4fa;font-weight:600}thead th{border-top:1px solid #98a6bf}.sign{text-align:center;table-layout:fixed}.sign th,.sign td{border:1px solid #c9d1e1;padding:5px 2px}.sign th:first-child{width:15%;font-size:.93em;color:#5b6984}.sign td{height:2em}.sign .last{color:var(--tone);background:var(--soft);font-weight:700}.sign .skip{color:#67748e;background:#f6f7fb}
+.grid,.ledger,.twins{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 16px}.grid{grid-template-columns:1fr 1fr 1fr}.wide{grid-column:1/-1}.span{grid-column:span 2}.field{display:block;font-size:.88em;color:#475675;font-weight:600}.value{display:block;border:1px solid #cbd4e8;padding:8px 11px;border-radius:6px;color:#192648;background:white;font-size:1.12em;font-weight:500;margin-top:4px}.req,.bad{color:#b82e35}.error{border:1.5px solid #c03236;background:#fffafa}.alert{border-left:4px solid #ba3037;background:#fff1f2;padding:10px 14px;margin:10px 0;color:#9f2530;border-radius:4px}.note,.box{padding:14px 16px;background:#f4f6fc;border-radius:8px;margin-top:12px}.box{border:1px solid #d7dfec;background:white}.ledger{grid-template-columns:repeat(4,1fr);gap:0;border:1px solid #d5ddec;border-radius:8px;overflow:hidden}.ledger div{padding:12px;border-right:1px solid #d5ddec}.ledger div:last-child{border:0;background:#f0f3ff}.ledger strong{display:block;font-size:1.2em;margin-top:3px}.result{background:var(--soft);color:var(--tone);padding:12px 16px;display:flex;justify-content:space-between;align-items:center;gap:6px;margin:8px 0 12px;border-radius:8px;flex-wrap:wrap}.result strong{font-size:1.23em}.actions{justify-content:flex-end;margin:14px 0}.button{display:inline-block;padding:8px 14px;border:1px solid #cbd4e7;border-radius:7px;font-weight:600;background:#fff;font-size:.93em}.primary{color:white;background:#4c55c7;border-color:#4c55c7}.blocked{color:#606b83;background:#edf0f6}.foot{margin-top:22px;padding-top:12px;border-top:1px solid #b9c3d7}.num{text-align:right;white-space:nowrap}tfoot td{font-weight:700;background:#eaf0ff}.data td{padding:10px}.data tbody tr:first-child{background:#f2f5ff}.line{padding:7px 0;border-bottom:1px solid #e2e7f1}.line:last-child{border-bottom:0}.line small{min-width:15%}.mono{font-family:Consolas,monospace;font-size:.96em}.letter{white-space:pre-wrap;line-height:1.44;margin:14px 0;padding:14px 18px;border:1px solid #ced7e8;border-radius:8px;font-size:.96em}.letter b{color:#354494}.scroll{overflow-x:auto}.plan .scroll table{min-width:665px}
+@media screen and (max-width:760px){nav{position:static;gap:5px;font-size:13px}nav b{width:100%;text-align:center}article{padding:20px 14px;border-radius:0;margin:12px auto}body{font-size:14px}.grid,.ledger{grid-template-columns:1fr 1fr}.twins{grid-template-columns:1fr}.sign{font-size:12px}.sign th:first-child{width:18%}.sign th,.sign td{padding:4px 1px}.ledger div{border:0}.result{display:grid}.step span{display:none}.bar small{width:100%}.letter{font-size:13px}}
+@page{size:A4 portrait;margin:13mm 15mm}
+@media print{body{background:white;font-size:10pt;line-height:1.4;print-color-adjust:exact;-webkit-print-color-adjust:exact}nav,.screen{display:none}article{margin:0;padding:0;border-radius:0;box-shadow:none;break-after:page}article:last-child{break-after:auto}h2{margin:1.05em 0 .45em}.title{margin:15px 0 7px}.value{padding:6px 8px}.sign th,.sign td{padding:4px 2px}.ledger div{padding:9px}.ledger strong{font-size:1.14em}.result{padding:10px}.foot{margin-top:15px}.line{padding:5px 0}.letter{font-size:9.1pt;line-height:1.35;margin:8px 0;padding:10px 15px}.box,.note{padding:10px 12px;margin-top:10px}.actions{margin:10px 0}.scroll{overflow:visible}.plan .scroll table{min-width:0}.data td{padding:9px 6px}.field,table,.ledger,.box,.result{break-inside:avoid}}
+@media print{
+ #edit .button,#mail .button{padding:5px 10px}
+ #edit td,#edit th{padding:6px 8px}
+ #edit .box{padding:7px 10px}
+ #edit .actions,#edit .alert{margin:7px 0}
+ #mail .line{padding:3px 0}
+ #mail .letter{line-height:1.24;font-size:9pt;padding:8px 12px}
+ #mail .foot{margin-top:9px;padding-top:8px}
+ #mail .title{margin:10px 0 4px}
+ #mail .actions{margin:6px 0}
+ #mail .letter .gap{display:none}
+}
+</style>
+</head>
+<body>
+<nav aria-label="시안 바로가기"><b>Office Chatbot　/　검토용 시안</b><a href="#normal">01 일반</a><a href="#over">02 예산초과</a><a href="#plan">03 사업계획</a><a href="#edit">04 등록·수정</a><a href="#mail">05 CFO 안내</a></nav>
+<article id="normal" class="">
+<div class="row bar"><b>OFFICE CHATBOT　 /　 2027 사업계획</b><small>1인 역할 실습　·　정적 시안　·　실제 처리 없음</small></div>
+<div class="row title"><h1>지출결의서</h1><span class="badge">일반　/　CFO 전결</span></div>
+<p class="muted">문서번호　실습-2027-001　 ·　 문서 버전　1　 ·　 작성일　2027. 03. 02　 ·　 문서 상태　작성 중</p>
+<div class="step screen"><b>01 기본정보</b><span>→</span><b>02 예산 확인</b><span>→</span>03 증빙첨부<span>→</span>04 최종 확인<span>→</span>05 상신<span>→</span>06 순차 결재</div>
+<h2><i>01</i> 결재선　<small>담당자 → 팀장 → CFO　 ·　 전결규정 실습안 1</small></h2>
+<table class="sign" aria-label="결재선"><thead><tr><th>역할</th><th>담당자</th><th>팀장</th><th>CFO</th><th>CEO</th></tr></thead><tbody>
+<tr><th scope="row">설정 이름</th><td>가상 직원 A</td><td>가상 팀장 B</td><td>가상 임원 C</td><td class="skip">가상 임원 D</td></tr>
+<tr><th scope="row">처리 상태</th><td>작성 중</td><td>검토 전</td><td class="last">최종 승인 전</td><td class="skip">전결 대상 아님</td></tr>
+<tr><th scope="row">실제 처리자</th><td></td><td></td><td></td><td class="skip"></td></tr>
+<tr><th scope="row">처리 일시</th><td></td><td></td><td></td><td class="skip"></td></tr>
+<tr><th scope="row">서명</th><td></td><td></td><td></td><td class="skip"></td></tr>
+</tbody></table>
+<div class="line"><span>현재 결재 단계　<b>상신 전</b></span><span>CFO 안내 메일　<b>대상 아님</b></span></div>
+
+<h2><i>02</i> 기본정보　<small>＊ 필수 입력　·　테두리 안의 값은 작성 예시</small></h2>
+<div class="grid"><div class="field ">신청자 <span class="req">*</span><span class="value">가상 직원 A</span></div><div class="field ">소속 <span class="req">*</span><span class="value">사업기획팀</span></div><div class="field ">지출 예정일 <span class="req">*</span><span class="value">2027. 03. 15</span></div><div class="field ">비용 계정 <span class="req">*</span><span class="value">EXP-001　여비교통비</span></div><div class="field ">거래처 <span class="req">*</span><span class="value">실습 교통사</span></div><div class="field ">신청금액 · 부가세 포함 <span class="req">*</span><span class="value">2,000,000 원</span></div><div class="field wide">지출 목적 <span class="req">*</span><span class="value">사업장 방문을 위한 교통비</span></div></div>
+<h2><i>03</i> 예산 확인　<small>예산연도 2027　·　적용 예산 버전 1　·　자동 표시 / 원</small></h2>
+<div class="ledger"><div><small>배정예산</small><strong>20,000,000</strong></div><div><small>승인 확정액</small><strong>18,000,000</strong></div><div><small>상신 중 예약액</small><strong>0</strong></div><div><small>현재 가용예산</small><strong>2,000,000</strong></div></div>
+<div class="result"><span>신청 후 예상 잔여예산　<strong>0원</strong></span><span>신청 후 예상 초과액　<strong>0원</strong></span></div>
+<p>신청금액과 가용예산이 같습니다. 팀장 검토 후 CFO의 최종 승인이 필요합니다.</p>
+<h2><i>04</i> 증빙첨부 <span class="req">*</span>　<small>1 / 5개　·　1.2 / 20 MiB　·　목록만 출력</small></h2>
+<div class="line"><span><b>실습_교통비.pdf</b>　 1.2 MiB　 <span class="tag">검증 통과 예시</span></span><span class="button screen">삭제</span></div>
+<small>PDF, JPG, JPEG, PNG　·　파일당 5 MiB 이하　·　원본은 문서 버전에 별도 연결</small>
+<div class="actions screen"><span class="button">초안 저장</span><span class="button">작성 중 미리보기</span><span class="button primary">증빙 확인으로 이동 →</span></div>
+<div class="foot"><span>가상 자료로 만든 작성 중 양식입니다. 미처리 칸은 비워 둡니다.</span><b>검토본　 01 / 05</b></div></article>
+<article id="over" class="over">
+<div class="row bar"><b>OFFICE CHATBOT　 /　 2027 사업계획</b><small>1인 역할 실습　·　정적 시안　·　실제 처리 없음</small></div>
+<div class="row title"><h1>지출결의서</h1><span class="badge">예산초과　/　CEO 전결</span></div>
+<p class="muted">문서번호　실습-2027-002　 ·　 문서 버전　1　 ·　 작성일　2027. 03. 02　 ·　 문서 상태　작성 중</p>
+<div class="step screen"><b>01 기본정보</b><span>→</span><b>02 예산 확인</b><span>→</span>03 증빙첨부<span>→</span>04 최종 확인<span>→</span>05 상신<span>→</span>06 순차 결재</div>
+<h2><i>01</i> 결재선　<small>담당자 → 팀장 → CFO → CEO　 ·　 전결규정 실습안 1</small></h2>
+<table class="sign" aria-label="결재선"><thead><tr><th>역할</th><th>담당자</th><th>팀장</th><th>CFO</th><th>CEO</th></tr></thead><tbody>
+<tr><th scope="row">설정 이름</th><td>가상 직원 A</td><td>가상 팀장 B</td><td>가상 임원 C</td><td>가상 임원 D</td></tr>
+<tr><th scope="row">처리 상태</th><td>작성 중</td><td>검토 전</td><td>검토 전</td><td class="last">최종 승인 전</td></tr>
+<tr><th scope="row">실제 처리자</th><td></td><td></td><td></td><td></td></tr>
+<tr><th scope="row">처리 일시</th><td></td><td></td><td></td><td></td></tr>
+<tr><th scope="row">서명</th><td></td><td></td><td></td><td></td></tr>
+</tbody></table>
+<div class="line"><span>현재 결재 단계　<b>상신 전</b></span><span>CFO 안내 메일　<b>미요청</b></span></div>
+<div class="alert"><b>다음 단계로 이동할 수 없습니다.</b>　예산초과 사유를 입력해 주세요.</div>
+<h2><i>02</i> 기본정보　<small>＊ 필수 입력　·　테두리 안의 값은 작성 예시</small></h2>
+<div class="grid"><div class="field ">신청자 <span class="req">*</span><span class="value">가상 직원 A</span></div><div class="field ">소속 <span class="req">*</span><span class="value">사업기획팀</span></div><div class="field ">지출 예정일 <span class="req">*</span><span class="value">2027. 03. 15</span></div><div class="field ">비용 계정 <span class="req">*</span><span class="value">EXP-001　여비교통비</span></div><div class="field ">거래처 <span class="req">*</span><span class="value">실습 교통사</span></div><div class="field ">신청금액 · 부가세 포함 <span class="req">*</span><span class="value">2,500,000 원</span></div><div class="field wide">지출 목적 <span class="req">*</span><span class="value">사업장 방문을 위한 교통비</span></div></div>
+<h2><i>03</i> 예산 확인　<small>예산연도 2027　·　적용 예산 버전 1　·　자동 표시 / 원</small></h2>
+<div class="ledger"><div><small>배정예산</small><strong>20,000,000</strong></div><div><small>승인 확정액</small><strong>18,000,000</strong></div><div><small>상신 중 예약액</small><strong>0</strong></div><div><small>현재 가용예산</small><strong>2,000,000</strong></div></div>
+<div class="result"><span>신청 후 예상 잔여예산　<strong>-500,000원</strong></span><span>신청 후 예상 초과액　<strong>500,000원</strong></span></div>
+<div class="field bad">예산초과 사유 ＊<div class="value error muted">　</div>가용예산을 500,000원 초과합니다. 실제 초과 사유를 입력해 주세요.</div>
+<h2><i>04</i> 증빙첨부 <span class="req">*</span>　<small>1 / 5개　·　1.2 / 20 MiB　·　목록만 출력</small></h2>
+<div class="line"><span><b>실습_교통비.pdf</b>　 1.2 MiB　 <span class="tag">검증 통과 예시</span></span><span class="button screen">삭제</span></div>
+<small>PDF, JPG, JPEG, PNG　·　파일당 5 MiB 이하　·　원본은 문서 버전에 별도 연결</small>
+<div class="actions screen"><span class="button">초안 저장</span><span class="button">작성 중 미리보기</span><span class="button blocked">다음 단계 잠김</span></div>
+<div class="foot"><span>가상 자료로 만든 작성 중 양식입니다. 미처리 칸은 비워 둡니다.</span><b>검토본　 02 / 05</b></div></article>
+<article id="plan" class="plan">
+<div class="row bar"><b>OFFICE CHATBOT　 /　 2027 사업계획</b><small>1인 역할 실습　·　정적 시안　·　실제 처리 없음</small></div>
+<div class="row title"><h1>사업계획 조회</h1><span class="badge">2027　/　연간</span></div>
+<p class="muted">가상 실습 계정 10개　 ·　 부가세 포함 총액　 ·　 원화 정수　 ·　 부서·프로젝트 구분 없음</p>
+<div class="row title"><span class="button">예산연도　2027　⌄</span><span class="button">계정코드 또는 계정명 검색　　　　</span><span class="button">CSV 등록</span><span class="button primary">＋ 사업계획 생성</span></div>
+<div class="ledger"><div><small>사업계획 총액</small><strong>200,000,000</strong></div><div><small>승인 확정액</small><strong>18,000,000</strong></div><div><small>상신 중 예약액</small><strong>0</strong></div><div><small>전체 가용예산</small><strong>182,000,000</strong></div></div>
+<h2><i>01</i> 계정별 예산　<small>2027년 계획 1차　·　단위 원</small></h2>
+<div class="scroll"><table class="data"><thead><tr><th>계정코드</th><th>비용 계정</th><th>버전</th><th class="num">배정예산</th><th class="num">승인 확정액</th><th class="num">예약액</th><th class="num">가용예산</th><th>관리</th></tr></thead><tbody><tr><td class="mono">EXP-001</td><td>여비교통비</td><td>1</td><td class="num">20,000,000</td><td class="num">18,000,000</td><td class="num">0</td><td class="num">2,000,000</td><td>수정</td></tr>
+<tr><td class="mono">EXP-002</td><td>소모품비</td><td>1</td><td class="num">10,000,000</td><td class="num">0</td><td class="num">0</td><td class="num">10,000,000</td><td>수정</td></tr>
+<tr><td class="mono">EXP-003</td><td>통신비</td><td>1</td><td class="num">12,000,000</td><td class="num">0</td><td class="num">0</td><td class="num">12,000,000</td><td>수정</td></tr>
+<tr><td class="mono">EXP-004</td><td>도서교육비</td><td>1</td><td class="num">8,000,000</td><td class="num">0</td><td class="num">0</td><td class="num">8,000,000</td><td>수정</td></tr>
+<tr><td class="mono">EXP-005</td><td>지급수수료</td><td>1</td><td class="num">30,000,000</td><td class="num">0</td><td class="num">0</td><td class="num">30,000,000</td><td>수정</td></tr>
+<tr><td class="mono">EXP-006</td><td>광고선전비</td><td>1</td><td class="num">40,000,000</td><td class="num">0</td><td class="num">0</td><td class="num">40,000,000</td><td>수정</td></tr>
+<tr><td class="mono">EXP-007</td><td>복리후생비</td><td>1</td><td class="num">25,000,000</td><td class="num">0</td><td class="num">0</td><td class="num">25,000,000</td><td>수정</td></tr>
+<tr><td class="mono">EXP-008</td><td>차량유지비</td><td>1</td><td class="num">15,000,000</td><td class="num">0</td><td class="num">0</td><td class="num">15,000,000</td><td>수정</td></tr>
+<tr><td class="mono">EXP-009</td><td>수선비</td><td>1</td><td class="num">10,000,000</td><td class="num">0</td><td class="num">0</td><td class="num">10,000,000</td><td>수정</td></tr>
+<tr><td class="mono">EXP-010</td><td>임차료</td><td>1</td><td class="num">30,000,000</td><td class="num">0</td><td class="num">0</td><td class="num">30,000,000</td><td>수정</td></tr></tbody>
+<tfoot><tr><td colspan="3">합계　10개 계정</td><td class="num">200,000,000</td><td class="num">18,000,000</td><td class="num">0</td><td class="num">182,000,000</td><td></td></tr></tfoot></table></div>
+<h2><i>02</i> 선택한 계정　<small>EXP-001　/　여비교통비</small></h2>
+<div class="box"><div class="line"><b>지출결의에 사용할 수 있는 금액</b><b>2,000,000원</b></div><div class="line"><span>현재 예산 버전 1　·　최초 등록 예시</span><span class="button">변경 이력 보기</span></div></div>
+<div class="note">승인 확정액 18,000,000원은 판정 실습을 위한 별도 예시입니다. 신규 사업계획에 사용액으로 등록하지 않습니다. 다른 계정의 잔액은 여비교통비 신청에 사용할 수 없습니다.</div>
+<div class="foot"><span>등록 전이라면 ‘미등록’을 표시하고 사업계획 등록으로 안내합니다.</span><b>검토본　 03 / 05</b></div></article><article id="edit" class="plan">
+<div class="row bar"><b>OFFICE CHATBOT　 /　 2027 사업계획</b><small>1인 역할 실습　·　정적 시안　·　실제 처리 없음</small></div>
+<div class="row title"><h1>사업계획 등록·수정</h1><span class="badge">저장 전 검토</span></div>
+<p class="muted">생성, CSV 등록, 수정은 각각 독립된 화면 예시입니다. 변경 전후를 확인해야 새 버전이 만들어집니다.</p>
+<h2><i>01</i> 새 사업계획</h2>
+<div class="box"><div class="grid"><div class="field">예산연도 ＊<div class="value">2027</div></div><div class="field">등록 방식<div class="value">기본 10개 계정</div></div><div class="field">등록 예정 총액<div class="value">200,000,000원</div></div></div>
+<div class="line"><small>직접 입력 시 코드 선택 → 계정명 자동 표시 → 예산금액 입력</small><span class="button primary">등록 내용 검토</span></div></div>
+<h2><i>02</i> CSV 등록　<small>예산연도, 계정코드, 계정명, 예산금액</small></h2>
+<div class="row"><span class="button">파일 선택　　실습_검증.csv</span><span>신규 1건　·　변경 1건　·　오류 2건</span></div>
+<div class="alert">4행과 5행에 오류가 있습니다. 파일을 고친 뒤 다시 검증해 주세요.</div>
+<table><thead><tr><th>행</th><th>예산연도</th><th>계정코드</th><th>계정명</th><th class="num">예산금액</th><th>검증 결과</th></tr></thead><tbody>
+<tr><td>2</td><td>2027</td><td>EXP-001</td><td>여비교통비</td><td class="num">21000000</td><td>변경 예정</td></tr>
+<tr><td>3</td><td>2027</td><td>EXP-002</td><td>소모품비</td><td class="num">10000000</td><td>신규 예정</td></tr>
+<tr><td>4</td><td>2027</td><td>EXP-003</td><td class="error">수선비</td><td class="num">12000000</td><td class="bad">계정명 불일치 · 통신비</td></tr>
+<tr><td>5</td><td>2027</td><td class="error">EXP-999</td><td>기타</td><td class="num error">-1</td><td class="bad">미등록 코드 · 음수</td></tr>
+</tbody></table>
+<div class="actions"><span class="button">다시 검증</span><span class="button blocked">등록 확정 잠김</span></div>
+<h2><i>03</i> 기존 예산 수정　<small>EXP-001　여비교통비</small></h2>
+<div class="box"><div class="grid"><div class="field">기존 예산 · 버전 1<div class="value">20,000,000원</div></div><div class="field">새 예산 ＊<div class="value">21,000,000원</div></div><div class="field">저장 후 적용 버전<div class="value">버전 2 예정</div></div></div>
+<div class="result"><span>계정 증감　<b>+1,000,000원</b></span><span>사업계획 총액　<b>200,000,000 → 201,000,000원</b></span></div>
+<p>이미 상신된 이 계정의 문서는 결재 전에 적용 버전이 달라져 재상신이 필요합니다.</p>
+<div class="actions"><span class="button">돌아가기</span><span class="button primary">차이 확인 후 새 버전 저장</span></div></div>
+<h2><i>04</i> 변경 이력　<small>저장 후 표시 예시</small></h2>
+<table><thead><tr><th>변경 일시</th><th>담당</th><th>변경 방식</th><th>예산 버전</th><th>이전 → 변경 금액</th></tr></thead><tbody><tr><td>2027. 03. 03 10:00</td><td>실습자 A</td><td>직접 수정</td><td>1 → 2</td><td>20,000,000 → 21,000,000원</td></tr></tbody></table>
+<div class="foot"><span>예산 수정으로 기존 승인 확정액이나 예약액은 사라지지 않습니다.</span><b>검토본　 04 / 05</b></div></article>
+<article id="mail" class="over">
+<div class="row bar"><b>OFFICE CHATBOT　 /　 2027 사업계획</b><small>1인 역할 실습　·　정적 시안　·　실제 처리 없음</small></div>
+<div class="row title"><h1>상신 전 최종 확인</h1><span class="badge">예산초과　/　발송 전</span></div>
+<p class="muted">02번 양식의 누락 항목을 보완했을 때의 배치입니다. 대괄호 안의 값은 실제 입력 전까지 비워 둡니다.</p>
+<div class="box"><div class="line"><small>지출결의서 보기</small><b>실습-2027-002　/　버전 1　·　담당자 → 팀장 → CFO → CEO</b></div>
+<div class="line"><small>CFO 수신 주소</small><span class="bad">〔설정된 수신 주소〕　설정 필요</span></div>
+<div class="line"><small>메일 제목</small><b>[예산초과 품의 상신 안내] 실습-2027-002 / 여비교통비 / 가상 직원 A</b></div>
+<div class="line"><small>첨부 PDF 미리보기</small><span>실습-2027-002_v1.pdf　·　파일명 예시　/　미준비</span></div>
+<div class="line"><small>등록 증빙 목록</small><span>실습_교통비.pdf　·　원본은 발송하지 않음</span></div></div>
+<div class="letter">CFO님, 안녕하세요.
+<span class="gap">
+</span>아래 지출결의 건이 사업계획의 가용예산을 초과하여 상신되어
+관련 내용을 공유드립니다.
+<span class="gap">
+</span><b style="display:inline-block;margin-top:3px">■ 품의 기본정보</b>
+- 문서번호 / 버전: 실습-2027-002 / 1
+- 신청자 / 소속: 가상 직원 A / 사업기획팀
+- 지출 예정일: 2027-03-15
+- 비용 계정: EXP-001 / 여비교통비
+- 거래처: 실습 교통사
+- 지출 목적: 사업장 방문을 위한 교통비
+<span class="gap">
+</span><b style="display:inline-block;margin-top:3px">■ 예산 현황</b>
+- 예산연도: 2027
+- 배정예산: 20,000,000원
+- 승인 확정액: 18,000,000원
+- 본 건 상신 전 예약액: 0원
+- 본 건 상신 전 가용예산: 2,000,000원
+- 신청금액: 2,500,000원
+- 신청 후 예상 잔여예산: -500,000원
+- 신청 후 예상 초과액: 500,000원
+<span class="gap">
+</span><b style="display:inline-block;margin-top:3px">■ 예산초과 사유</b>
+<span class="bad">〔사용자가 입력하고 확인한 초과 사유〕</span>
+<span class="gap">
+</span><b style="display:inline-block;margin-top:3px">■ 결재 진행</b>
+- 결재선: 담당자 → 팀장 → CFO → CEO
+- 현재 단계: 팀장 대기
+- 최종 전결권자: CEO
+<span class="gap">
+</span>본 메일은 예산초과 품의의 상신 안내입니다.
+팀장 검토 완료 후 정해진 순서에 따라 CFO 검토를 진행하며,
+최종 승인은 CEO가 처리합니다.
+<span class="gap">
+</span><b style="display:inline-block;margin-top:3px">■ 첨부 및 증빙</b>
+- 첨부: 실습-2027-002_v1.pdf
+- 등록 증빙: 실습_교통비.pdf
+<span class="gap">
+</span>상세 내용은 첨부된 지출결의서를 확인해 주시기 바랍니다.
+<span class="gap">
+</span>감사합니다.
+가상 직원 A / 사업기획팀</div>
+<p>□　지출결의서, 결재 경로와 증빙 목록을 최종 확인했습니다.</p>
+<p>□　CFO 수신 주소, 제목, 본문과 첨부 PDF를 확인하고 발송에 동의합니다.</p>
+<div class="actions"><span class="button">수정으로 돌아가기</span><span class="button blocked">예산초과 품의 상신 및 CFO 메일 발송</span></div>
+<div class="foot"><span>상신 성공 시점의 문구를 미리 보여 줍니다. 이 검토본으로 발송할 수 없습니다.</span><b>검토본　 05 / 05</b></div></article>
+</body></html>

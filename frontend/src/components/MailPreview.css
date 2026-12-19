@@ -1,0 +1,71 @@
+.scroll-area[hidden] { display: none; }
+.gmail-panel { width: min(100%, var(--width)); margin-inline: auto; font-size: 14px; line-height: 1.6; }
+.gmail-head, .gmail-buttons, .gmail-tabs, .gmail-row { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.gmail-head, .gmail-row { justify-content: space-between; }
+.gmail-head { margin-bottom: 22px; }
+.gmail-head h1 { font-size: 28px; letter-spacing: -.03em; }
+.gmail-panel h2 { margin: 0; font-size: 17px; }
+.gmail-panel fieldset { min-width: 0; border: 0; padding: 0; margin: 0; }
+.gmail-panel :is(p, small) { color: var(--muted); }
+.gmail-panel p[role=alert] { color: #a23d28; margin-bottom: 12px; }
+.gmail-panel button {
+  border-radius: 9px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent);
+}
+.gmail-panel button:enabled:hover { border-color: var(--accent); }
+.gmail-panel button.primary { background: var(--accent); border-color: var(--accent); color: white; }
+.gmail-panel button.primary:enabled:hover { background: #424abe; }
+.gmail-tabs button[aria-pressed=true] { background: var(--soft); border-color: #acbaff; }
+.gmail-confirm { margin: 14px 0; }
+.gmail-card, .gmail-question, .gmail-note {
+  width: 100%;
+  padding: 20px;
+  border: 1px solid var(--border);
+  background: white;
+  border-radius: 16px;
+  margin: 0 0 14px;
+  box-shadow: 0 5px 20px #5667ae10;
+}
+.gmail-question, .gmail-note { background: var(--soft); border-color: var(--border); padding: 14px 18px; }
+.gmail-question { background: #fffbf1; border-color: #e7cc89; }
+.gmail-question small { display: block; }
+.gmail-note p { margin: 4px 0; }
+.gmail-card label { display: block; font-weight: 600; color: #364d56; margin-bottom: 14px; }
+.gmail-card :is(input, select, textarea) {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: 40px;
+  border: 1px solid var(--border);
+  padding: 9px 11px;
+  border-radius: 9px;
+  background: #fff;
+  margin-top: 5px;
+  color: #20294b;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 400;
+}
+.gmail-card :is(input, select, textarea):focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.gmail-card textarea { max-height: 42vh; resize: vertical; }
+.gmail-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 12px; }
+.gmail-card dl { display: grid; grid-template-columns: 94px 1fr; gap: 8px; }
+.gmail-card dt { color: var(--muted); }
+.gmail-card dd { margin: 0; overflow-wrap: anywhere; }
+.gmail-card a { color: var(--accent); text-decoration: underline; }
+.gmail-content { white-space: pre-wrap; overflow-wrap: anywhere; margin: 14px 0; padding: 14px; background: #f6f9fa; border-radius: 10px; }
+.gmail-buttons { justify-content: flex-end; }
+.gmail-card .gmail-buttons, .gmail-question .gmail-buttons { margin: 12px 0; }
+.gmail-card summary { cursor: pointer; font-weight: 600; }
+.gmail-row { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--border); }
+.gmail-row div { flex: 1; min-width: 140px; }
+@media (max-width: 640px) {
+  .gmail-card { padding: 14px; }
+  .gmail-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gmail-grid label:first-child { grid-column: 1 / -1; }
+  .gmail-card dl { grid-template-columns: 72px 1fr; }
+  .gmail-head { align-items: start; }
+}
